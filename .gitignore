@@ -1,0 +1,20 @@
+# Environnement virtuel (se recrée avec requirements.txt)
+.venv/
+
+# Fichiers temporaires de Python
+__pycache__/
+*.pyc
+
+# Sauvegardes automatiques de Jupyter
+.ipynb_checkpoints/
+
+# Données générées (trop lourdes, se régénèrent avec le code)
+data/
+*.npz
+
+# Poids des modèles entraînés
+*.pt
+*.pth
+
+# Fichiers temporaires de Word
+~$*
